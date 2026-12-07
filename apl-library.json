@@ -1,0 +1,20 @@
+{
+  "name": "infini_gram",
+  "package": "infini-gram",
+  "version": "1.0.0",
+  "title": "مكتبة infini_gram — مكتبة infini_gram للغة APL للغة APL",
+  "description": "مكتبة infini_gram للغة APL. كلمات عربية للغة APL تلف حزمة infini_gram.",
+  "entry": "infini_gram_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "infini-gram"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "infini_gram"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-infini_gram"
+}
